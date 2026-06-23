@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.17.3/.schema/devbox.schema.json",
+  "packages": [
+    "go@1.26.3"
+  ],
+  "env": {
+    "PROJECT_DIR": "$PWD"
+  },
+  "shell": {
+    "init_hook": [
+      ". ./scripts/devbox/init.sh"
+    ],
+    "scripts": {
+      "install": ". ./scripts/devbox/install.sh"
+    }
+  }
+}
